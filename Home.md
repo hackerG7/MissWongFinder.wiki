@@ -12,3 +12,6 @@ how to use MissWongFinder:
 5. Once the AI found Miss Wong, it will send the photo to the other page.
 
 That's it, enjoy.
+
+video demo:
+https://www.youtube.com/watch?v=Pp1HTVzwHTQ&feature=youtu.be
